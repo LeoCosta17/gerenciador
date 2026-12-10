@@ -1,0 +1,142 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CONFIG>
+  <ProjectSession>
+    <Version Value="12"/>
+    <BuildModes Active="Default"/>
+    <Units>
+      <Unit>
+        <Filename Value="gerenciador.lpr"/>
+        <IsPartOfProject Value="True"/>
+        <EditorIndex Value="-1"/>
+        <TopLine Value="2"/>
+        <CursorPos X="41" Y="7"/>
+        <UsageCount Value="45"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src/Forms/frmprincipal.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormPrincipal"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="frmPrincipal"/>
+        <CursorPos X="26" Y="61"/>
+        <UsageCount Value="45"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src/Models/ucliente.pas"/>
+        <IsPartOfProject Value="True"/>
+        <UnitName Value="uCliente"/>
+        <EditorIndex Value="5"/>
+        <CursorPos Y="6"/>
+        <UsageCount Value="45"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src/Forms/frmcadastrocliente.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormCadastroCliente"/>
+        <HasResources Value="True"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="frmCadastroCliente"/>
+        <IsVisibleTab Value="True"/>
+        <EditorIndex Value="1"/>
+        <TopLine Value="16"/>
+        <CursorPos Y="27"/>
+        <UsageCount Value="41"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="/usr/lib/lazarus/4.0/lcl/include/control.inc"/>
+        <EditorIndex Value="4"/>
+        <TopLine Value="3996"/>
+        <CursorPos Y="4010"/>
+        <UsageCount Value="19"/>
+        <Loaded Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="database/dmconexao.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="DataModuleConexao"/>
+        <ResourceBaseClass Value="DataModule"/>
+        <UnitName Value="dmConexao"/>
+        <EditorIndex Value="3"/>
+        <TopLine Value="29"/>
+        <CursorPos Y="29"/>
+        <UsageCount Value="21"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+      <Unit>
+        <Filename Value="src/Forms/frmbuscacliente.pas"/>
+        <IsPartOfProject Value="True"/>
+        <ComponentName Value="FormBuscaCliente"/>
+        <ResourceBaseClass Value="Form"/>
+        <UnitName Value="frmBuscaCliente"/>
+        <EditorIndex Value="2"/>
+        <CursorPos X="36" Y="3"/>
+        <UsageCount Value="20"/>
+        <Loaded Value="True"/>
+        <LoadedDesigner Value="True"/>
+      </Unit>
+    </Units>
+    <JumpHistory HistoryIndex="10">
+      <Position>
+        <Filename Value="src/Models/ucliente.pas"/>
+        <Caret Line="22" Column="23"/>
+      </Position>
+      <Position>
+        <Filename Value="src/Models/ucliente.pas"/>
+        <Caret Line="16" Column="71" TopLine="4"/>
+      </Position>
+      <Position>
+        <Filename Value="src/Forms/frmcadastrocliente.pas"/>
+        <Caret Line="43" Column="24" TopLine="20"/>
+      </Position>
+      <Position>
+        <Filename Value="src/Forms/frmprincipal.pas"/>
+        <Caret Line="42" Column="15" TopLine="26"/>
+      </Position>
+      <Position>
+        <Filename Value="src/Forms/frmprincipal.pas"/>
+        <Caret Line="42" Column="15" TopLine="26"/>
+      </Position>
+      <Position>
+        <Filename Value="database/dmconexao.pas"/>
+        <Caret Line="50" Column="23" TopLine="23"/>
+      </Position>
+      <Position>
+        <Filename Value="database/dmconexao.pas"/>
+        <Caret Line="34" Column="16" TopLine="32"/>
+      </Position>
+      <Position>
+        <Filename Value="database/dmconexao.pas"/>
+        <Caret Line="37" Column="43" TopLine="19"/>
+      </Position>
+      <Position>
+        <Filename Value="src/Forms/frmprincipal.pas"/>
+        <Caret Line="43" Column="15" TopLine="21"/>
+      </Position>
+      <Position>
+        <Filename Value="src/Forms/frmprincipal.pas"/>
+        <Caret Line="55" Column="36" TopLine="34"/>
+      </Position>
+      <Position>
+        <Filename Value="src/Forms/frmprincipal.pas"/>
+        <Caret Line="59" Column="22" TopLine="34"/>
+      </Position>
+    </JumpHistory>
+    <RunParams>
+      <FormatVersion Value="2"/>
+      <Modes ActiveMode=""/>
+    </RunParams>
+    <HistoryLists>
+      <List Name="LaunchingApplication" Type="File" Count="2">
+        <Item1 Value="/usr/bin/xterm -T &apos;Lazarus Run Output&apos; -e $(LazarusDir)/tools/runwait.sh $(TargetCmdLine)"/>
+        <Item2 Value="/usr/bin/gnome-terminal -t &apos;Lazarus Run Output&apos; -e &apos;$(LazarusDir)/tools/runwait.sh $(TargetCmdLine)&apos;"/>
+      </List>
+    </HistoryLists>
+  </ProjectSession>
+</CONFIG>

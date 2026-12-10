@@ -1,0 +1,24 @@
+object DataModuleConexao: TDataModuleConexao
+  OnCreate = DataModuleCreate
+  OldCreateOrder = False
+  Height = 242
+  HorizontalOffset = 448
+  VerticalOffset = 32
+  Width = 400
+  object SQLite3Connection1: TSQLite3Connection
+    Connected = True
+    LoginPrompt = False
+    DatabaseName = '/home/leonardo/Coding/lazarus/projects/gerenciador/database/gerenciador.db'
+    KeepConnection = True
+    Transaction = SQLTransaction1
+    AlwaysUseBigint = False
+    Left = 64
+    Top = 16
+  end
+  object SQLTransaction1: TSQLTransaction
+    Active = True
+    Database = SQLite3Connection1
+    Left = 192
+    Top = 16
+  end
+end
