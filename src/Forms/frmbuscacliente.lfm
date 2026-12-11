@@ -8,6 +8,7 @@ object FormBuscaCliente: TFormBuscaCliente
   ClientHeight = 510
   ClientWidth = 800
   Position = poScreenCenter
+  OnShow = FormShow
   object Panel1: TPanel
     Left = 0
     Height = 136
@@ -57,6 +58,7 @@ object FormBuscaCliente: TFormBuscaCliente
         Caption = 'Nome'
         Checked = True
         TabOrder = 0
+        TabStop = True
       end
       object RadioButton2: TRadioButton
         Left = 185
@@ -110,6 +112,140 @@ object FormBuscaCliente: TFormBuscaCliente
       Align = alLeft
       Caption = 'Novo'
       TabOrder = 1
+      OnClick = Button2Click
     end
+  end
+  object gridClientes: TDBGrid
+    Left = 8
+    Height = 316
+    Top = 139
+    Width = 776
+    Color = clWindow
+    Columns = <    
+      item
+        Title.Caption = 'ID'
+        Width = 50
+        FieldName = 'ID'
+      end    
+      item
+        Title.Caption = 'NOME'
+        Width = 300
+        FieldName = 'NOME'
+      end    
+      item
+        Title.Caption = 'TELEFONE'
+        Width = 150
+        FieldName = 'TELEFONE'
+      end    
+      item
+        Title.Caption = 'CELULAR'
+        Width = 150
+        FieldName = 'CELULAR'
+      end    
+      item
+        Title.Caption = 'ENDERECO'
+        Width = 350
+        FieldName = 'ENDERECO'
+      end>
+    DataSource = DataSource1
+    ReadOnly = True
+    TabOrder = 2
+  end
+  object SQLQuery1: TSQLQuery
+    PacketRecords = -1
+    IndexName = 'DEFAULT_ORDER'
+    MaxIndexesCount = 4
+    FieldDefs = <    
+      item
+        Name = 'ID'
+        DataType = ftAutoInc
+        Precision = -1
+      end    
+      item
+        Name = 'NOME'
+        DataType = ftString
+        Precision = -1
+        Size = 100
+      end    
+      item
+        Name = 'TELEFONE'
+        DataType = ftString
+        Precision = -1
+        Size = 20
+      end    
+      item
+        Name = 'CELULAR'
+        DataType = ftString
+        Precision = -1
+        Size = 20
+      end    
+      item
+        Name = 'ENDERECO'
+        DataType = ftString
+        Precision = -1
+        Size = 255
+      end>
+    Database = DataModuleConexao.SQLite3Connection1
+    Transaction = DataModuleConexao.SQLTransaction1
+    SQL.Strings = (
+      'select ID, NOME, TELEFONE, CELULAR, ENDERECO from CLIENTES;'
+    )
+    Options = [sqoKeepOpenOnCommit]
+    Params = <>
+    Macros = <>
+    Left = 24
+    Top = 264
+    object SQLQuery1ID: TAutoIncField
+      FieldKind = fkData
+      FieldName = 'ID'
+      Index = 0
+      LookupCache = False
+      ProviderFlags = [pfInUpdate, pfInWhere]
+      ReadOnly = False
+      Required = False
+    end
+    object SQLQuery1NOME: TStringField
+      FieldKind = fkData
+      FieldName = 'NOME'
+      Index = 1
+      LookupCache = False
+      ProviderFlags = [pfInUpdate, pfInWhere]
+      ReadOnly = False
+      Required = True
+      Size = 100
+    end
+    object SQLQuery1TELEFONE: TStringField
+      FieldKind = fkData
+      FieldName = 'TELEFONE'
+      Index = 2
+      LookupCache = False
+      ProviderFlags = [pfInUpdate, pfInWhere]
+      ReadOnly = False
+      Required = False
+    end
+    object SQLQuery1CELULAR: TStringField
+      FieldKind = fkData
+      FieldName = 'CELULAR'
+      Index = 3
+      LookupCache = False
+      ProviderFlags = [pfInUpdate, pfInWhere]
+      ReadOnly = False
+      Required = False
+    end
+    object SQLQuery1ENDERECO: TStringField
+      FieldKind = fkData
+      FieldName = 'ENDERECO'
+      Index = 4
+      LookupCache = False
+      ProviderFlags = [pfInUpdate, pfInWhere]
+      ReadOnly = False
+      Required = False
+      Size = 255
+    end
+  end
+  object DataSource1: TDataSource
+    DataSet = SQLQuery1
+    Left = 160
+    Top = 264
   end
 end

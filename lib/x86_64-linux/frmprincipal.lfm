@@ -22,12 +22,6 @@ object FormPrincipal: TFormPrincipal
           OnClick = MenuItem6Click
         end
       end
-      object MenuItem3: TMenuItem
-        Caption = 'Formas Pagamento'
-      end
-      object MenuItem4: TMenuItem
-        Caption = 'Entregadores'
-      end
     end
   end
 end

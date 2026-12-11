@@ -24,7 +24,6 @@ begin
       Application.Initialize;
 			Application.CreateForm(TDataModuleConexao, DataModuleConexao);
 			Application.CreateForm(TFormPrincipal, FormPrincipal);
-			Application.CreateForm(TFormBuscaCliente, FormBuscaCliente);
       Application.Run;
 end.
 
