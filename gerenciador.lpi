@@ -64,6 +64,7 @@
         <Filename Value="database/dmconexao.pas"/>
         <IsPartOfProject Value="True"/>
         <ComponentName Value="DataModuleConexao"/>
+        <HasResources Value="True"/>
         <ResourceBaseClass Value="DataModule"/>
         <UnitName Value="dmConexao"/>
       </Unit>
@@ -71,6 +72,7 @@
         <Filename Value="src/Forms/frmbuscacliente.pas"/>
         <IsPartOfProject Value="True"/>
         <ComponentName Value="FormBuscaCliente"/>
+        <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
         <UnitName Value="frmBuscaCliente"/>
       </Unit>
@@ -79,7 +81,7 @@
   <CompilerOptions>
     <Version Value="11"/>
     <Target>
-      <Filename Value="gerenciador"/>
+      <Filename Value="bin/gerenciador"/>
     </Target>
     <SearchPaths>
       <IncludeFiles Value="$(ProjOutDir)"/>
@@ -89,6 +91,7 @@
     <Linking>
       <Debugging>
         <DebugInfoType Value="dsDwarf3"/>
+        <UseHeaptrc Value="True"/>
       </Debugging>
       <Options>
         <Win32>

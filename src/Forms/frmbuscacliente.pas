@@ -13,18 +13,19 @@ type
 			{ TFormBuscaCliente }
 
       TFormBuscaCliente = class(TForm)
-						Button1: TButton;
-						Button2: TButton;
+						btnBuscar: TButton;
+						btnCadastrar: TButton;
 						DataSource1: TDataSource;
 						edtBusca: TEdit;
 						gridClientes: TDBGrid;
 						Label1: TLabel;
 						Panel1: TPanel;
 						Panel2: TPanel;
-						RadioButton1: TRadioButton;
-						RadioButton2: TRadioButton;
-						RadioButton3: TRadioButton;
-						RadioButton4: TRadioButton;
+						rdTodos: TRadioButton;
+						rdNome: TRadioButton;
+						rdTelefone: TRadioButton;
+						rdCelular: TRadioButton;
+						rdEndereco: TRadioButton;
 						RadioGroup1: TRadioGroup;
 						SQLQuery1: TSQLQuery;
 						SQLQuery1CELULAR: TStringField;
@@ -32,7 +33,8 @@ type
 						SQLQuery1ID: TAutoIncField;
 						SQLQuery1NOME: TStringField;
 						SQLQuery1TELEFONE: TStringField;
-						procedure Button2Click(Sender: TObject);
+						procedure btnBuscarClick(Sender: TObject);
+      procedure btnCadastrarClick(Sender: TObject);
       procedure FormShow(Sender: TObject);
       private
 
@@ -56,7 +58,7 @@ begin
      SQLQuery1.Open;
 end;
 
-procedure TFormBuscaCliente.Button2Click(Sender: TObject);
+procedure TFormBuscaCliente.btnCadastrarClick(Sender: TObject);
 var
   FCadCliente:TFormCadastroCliente;
 begin
@@ -66,6 +68,48 @@ begin
 	finally
     FCadCliente.Free;
 	end;
+end;
+
+procedure TFormBuscaCliente.btnBuscarClick(Sender: TObject);
+var
+  Query, Busca, Filtro:String;
+begin
+  Query:= 'SELECT ID, NOME, TELEFONE, CELULAR, ENDERECO FROM CLIENTES';
+
+  if rdNome.Checked then
+  begin
+    Filtro:=' WHERE NOME LIKE :busca'
+	end
+  else if rdTelefone.Checked then
+  begin
+    Filtro:=' WHERE TELEFONE LIKE :busca';
+  end
+  else if rdCelular.Checked then
+  begin
+    Filtro:=' WHERE CELULAR LIKE :busca'
+  end
+  else if rdEndereco.Checked then
+  begin
+    Filtro:='  WHERE ENDERECO LIKE :busca'
+  end
+  else
+  begin
+    rdTodos.Checked:=True;
+    edtBusca.Text:='';
+    SQLQuery1.Close;
+    SQLQuery1.SQL.Text:=Query;
+    SQLQuery1.Open;
+    Exit;
+  end;
+
+  Busca:=Trim(edtBusca.Text);
+  if Busca=''then
+    ShowMessage('Buscas com filtro é necessário informar valores.');
+
+  SQLQuery1.Close;
+  SQLQuery1.SQL.Text := Query + Filtro;
+  SQLQuery1.ParamByName('busca').AsString := '%' + Busca + '%';
+  SQLQuery1.Open;
 end;
 
 end.
