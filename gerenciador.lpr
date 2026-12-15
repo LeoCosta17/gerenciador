@@ -10,8 +10,8 @@ uses
       athreads,
       {$ENDIF}
       Interfaces, // this includes the LCL widgetset
-      Forms, frmPrincipal, uCliente, frmCadastroCliente, dmConexao,
-frmBuscaCliente;
+      Forms, uFrmPrincipal, uCliente, uFrmCadastroCliente, dmConexao,
+uFrmBuscaCliente;
 
 {$R *.res}
 
@@ -23,7 +23,7 @@ begin
       {$POP}
       Application.Initialize;
 			Application.CreateForm(TDataModuleConexao, DataModuleConexao);
-			Application.CreateForm(TFormPrincipal, FormPrincipal);
+			Application.CreateForm(TfrmPrincipal, frmPrincipal);
       Application.Run;
 end.
 

@@ -16,6 +16,7 @@ type
     FCelular:string;
     FEndereco:string;
   public
+    procedure Validar;
     property Id: SmallInt read FId write FId;
     property Nome: string read FNome write FNome;
     property Telefone: string read FTelefone write FTelefone;
@@ -24,6 +25,13 @@ type
   end;
 
 implementation
+    procedure TCliente.Validar();
+    begin
+      if Trim(FNome)=''then
+        raise Exception.Create('Nome do cliente é obrigatório.');
+      if (Trim(FTelefone)='') and (Trim(FCelular)='') then
+        raise Exception.Create('Necessário informar um contato do cliente (Telefone ou Celular).');
+		end;
 
 end.
 

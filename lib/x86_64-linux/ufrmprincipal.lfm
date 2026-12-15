@@ -1,10 +1,11 @@
-object FormPrincipal: TFormPrincipal
+object frmPrincipal: TfrmPrincipal
   Left = 448
   Height = 476
   Top = 32
   Width = 755
-  Caption = 'FormPrincipal'
+  Caption = 'frmPrincipal'
   Menu = MainMenu1
+  LCLVersion = '4.0.0.4'
   WindowState = wsMaximized
   object MainMenu1: TMainMenu
     Left = 56

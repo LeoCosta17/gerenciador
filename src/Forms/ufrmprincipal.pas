@@ -1,4 +1,4 @@
-unit frmPrincipal;
+unit uFrmPrincipal;
 
 {$mode objfpc}{$H+}
 
@@ -6,13 +6,13 @@ interface
 
 uses
       Classes, SysUtils, SQLite3Conn, SQLDB, DB, Forms, Controls, Graphics,
-			Dialogs, Menus, frmCadastroCliente, frmBuscaCliente;
+			Dialogs, Menus, uFrmCadastroCliente, uFrmBuscaCliente;
 
 type
 
-			{ TFormPrincipal }
+			{ TfrmPrincipal }
 
-      TFormPrincipal = class(TForm)
+      TfrmPrincipal = class(TForm)
 						MainMenu1: TMainMenu;
 						MenuItem1: TMenuItem;
 						MenuItem2: TMenuItem;
@@ -27,20 +27,20 @@ type
       end;
 
 var
-      FormPrincipal: TFormPrincipal;
+      frmPrincipal: TfrmPrincipal;
 
 implementation
 
 {$R *.lfm}
 
-{ TFormPrincipal }
+{ TfrmPrincipal }
 
 
-procedure TFormPrincipal.MenuItem5Click(Sender: TObject);
+procedure TfrmPrincipal.MenuItem5Click(Sender: TObject);
 var
-  FCadCliente:TFormCadastroCliente;
+  FCadCliente:TfrmCadastroCliente;
 begin
-  FCadCliente:= TFormCadastroCliente.Create(Application);
+  FCadCliente:= TfrmCadastroCliente.Create(Application);
   try
     FCadCliente.ShowModal;
 	finally
@@ -48,11 +48,11 @@ begin
 	end;
 end;
 
-procedure TFormPrincipal.MenuItem6Click(Sender: TObject);
+procedure TfrmPrincipal.MenuItem6Click(Sender: TObject);
 var
-  FCadBuscaCliente:TFormBuscaCliente;
+  FCadBuscaCliente:TfrmBuscaCliente;
 begin
-  FCadBuscaCliente:=TFormBuscaCliente.Create(Application);
+  FCadBuscaCliente:=TfrmBuscaCliente.Create(Application);
   try
     FCadBuscaCliente.ShowModal;
 	finally

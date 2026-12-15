@@ -1,4 +1,4 @@
-unit frmBuscaCliente;
+unit uFrmBuscaCliente;
 
 {$mode ObjFPC}{$H+}
 
@@ -6,13 +6,13 @@ interface
 
 uses
       Classes, SysUtils, SQLDB, DB, BufDataset, Forms, Controls, Graphics,
-			Dialogs, ExtCtrls, DBGrids, StdCtrls, dmConexao, frmCadastroCliente;
+			Dialogs, ExtCtrls, DBGrids, StdCtrls, dmConexao, uFrmCadastroCliente;
 
 type
 
-			{ TFormBuscaCliente }
+			{ TfrmBuscaCliente }
 
-      TFormBuscaCliente = class(TForm)
+      TfrmBuscaCliente = class(TForm)
 						btnBuscar: TButton;
 						btnCadastrar: TButton;
 						DataSource1: TDataSource;
@@ -43,26 +43,26 @@ type
       end;
 
 var
-      FormBuscaCliente: TFormBuscaCliente;
+      frmBuscaCliente: TfrmBuscaCliente;
 
 implementation
 
 {$R *.lfm}
 
-{ TFormBuscaCliente }
+{ TfrmBuscaCliente }
 
 
-procedure TFormBuscaCliente.FormShow(Sender: TObject);
+procedure TfrmBuscaCliente.FormShow(Sender: TObject);
 begin
    if not SQLQuery1.Active then
      SQLQuery1.Open;
 end;
 
-procedure TFormBuscaCliente.btnCadastrarClick(Sender: TObject);
+procedure TfrmBuscaCliente.btnCadastrarClick(Sender: TObject);
 var
-  FCadCliente:TFormCadastroCliente;
+  FCadCliente:TfrmCadastroCliente;
 begin
-  FCadCliente:=TFormCadastroCliente.Create(Application);
+  FCadCliente:=TfrmCadastroCliente.Create(Application);
   try
     FCadCliente.ShowModal;
 	finally
@@ -70,7 +70,7 @@ begin
 	end;
 end;
 
-procedure TFormBuscaCliente.btnBuscarClick(Sender: TObject);
+procedure TfrmBuscaCliente.btnBuscarClick(Sender: TObject);
 var
   Query, Busca, Filtro:String;
 begin

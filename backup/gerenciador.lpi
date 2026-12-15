@@ -40,12 +40,12 @@
         <IsPartOfProject Value="True"/>
       </Unit>
       <Unit>
-        <Filename Value="src/Forms/frmprincipal.pas"/>
+        <Filename Value="src/Forms/ufrmprincipal.pas"/>
         <IsPartOfProject Value="True"/>
-        <ComponentName Value="FormPrincipal"/>
+        <ComponentName Value="frmPrincipal"/>
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
-        <UnitName Value="frmPrincipal"/>
+        <UnitName Value="uFrmPrincipal"/>
       </Unit>
       <Unit>
         <Filename Value="src/Models/ucliente.pas"/>
@@ -53,12 +53,12 @@
         <UnitName Value="uCliente"/>
       </Unit>
       <Unit>
-        <Filename Value="src/Forms/frmcadastrocliente.pas"/>
+        <Filename Value="src/Forms/ufrmcadastrocliente.pas"/>
         <IsPartOfProject Value="True"/>
-        <ComponentName Value="FormCadastroCliente"/>
+        <ComponentName Value="frmCadastroCliente"/>
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
-        <UnitName Value="frmCadastroCliente"/>
+        <UnitName Value="uFrmCadastroCliente"/>
       </Unit>
       <Unit>
         <Filename Value="database/dmconexao.pas"/>
@@ -69,19 +69,19 @@
         <UnitName Value="dmConexao"/>
       </Unit>
       <Unit>
-        <Filename Value="src/Forms/frmbuscacliente.pas"/>
+        <Filename Value="src/Forms/ufrmbuscacliente.pas"/>
         <IsPartOfProject Value="True"/>
-        <ComponentName Value="FormBuscaCliente"/>
+        <ComponentName Value="frmBuscaCliente"/>
         <HasResources Value="True"/>
         <ResourceBaseClass Value="Form"/>
-        <UnitName Value="frmBuscaCliente"/>
+        <UnitName Value="uFrmBuscaCliente"/>
       </Unit>
     </Units>
   </ProjectOptions>
   <CompilerOptions>
     <Version Value="11"/>
     <Target>
-      <Filename Value="gerenciador"/>
+      <Filename Value="bin/gerenciador"/>
     </Target>
     <SearchPaths>
       <IncludeFiles Value="$(ProjOutDir)"/>
